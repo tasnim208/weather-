@@ -5,6 +5,7 @@ import NavBar from "./components/NavBar";
 import About from "./pages/About";
 import Home from "./pages/Home";
 import Weather from "./pages/Weather";
+import Auth from "./pages/Auth";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/weather" element={<Weather />} />
             <Route path="/about" element={<About />} />
+            <Route path="/auth" element={<Auth />} />
           </Routes>
         </main>
       </div>

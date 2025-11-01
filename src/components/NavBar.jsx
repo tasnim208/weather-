@@ -1,20 +1,24 @@
 import React from 'react'
-import {Link} from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import '../styles/NavBar.css'
+
 export default function NavBar() {
-  return(
+  return (
     <nav className='navbar'>
-        <ul className='nav-links'>
-          <li>
-            <Link to ="/">Accueil</Link>
-          </li>
-          <li>
-            <Link to ="/Weather">weather</Link>
-          </li>
-          <li>
-            <Link to ="/About">A props</Link>
-          </li>
-        </ul>
+      <ul className='nav-links'>
+        <li>
+          <Link to="/">Accueil</Link>
+        </li>
+        <li>
+          <Link to="/weather">Météo</Link>
+        </li>
+        <li>
+          <Link to="/about">À propos</Link>
+        </li>
+        <li>
+          <Link to="/auth">S’authentifier</Link>
+        </li>
+      </ul>
     </nav>
   )
 }
